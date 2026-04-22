@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.FriskTemmie.endportal_bye_bye.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "endportal_bye_bye.refmap.json",
+  "mixins": [
+    "MixinEndPortalBlock"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
