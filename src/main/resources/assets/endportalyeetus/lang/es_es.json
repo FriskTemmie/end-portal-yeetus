@@ -1,0 +1,8 @@
+{
+  "config.donothing.name": "Portal del End no hace nada.",
+  "config.donothing.description": "Desactiva completamente el portal del End.",
+  "config.teleportstospawn.name": "Portal del End teletransporta para el spawn del mundo",
+  "config.teleportstospawn.description": "Portal del End teletransporta el jugador para el spawn del mundo en lugar de la dimensión End.",
+  "config.teleportstohome.name": "Portal del End teletransporta para el spawn del jugador",
+  "config.teleportstohome.description": "Portal del End teletransporta el jugador para su propio spawnpoint en lugar de la dimensión End."
+}
