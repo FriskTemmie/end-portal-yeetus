@@ -1,0 +1,8 @@
+{
+  "config.donothing.name": "End portal block does nothing",
+  "config.donothing.description": "Disable end portal block from doing anything.",
+  "config.teleportstospawn.name": "End Portal Block teleports to worldspawn",
+  "config.teleportstospawn.description": "End Portal Block teleports players to the world spawn instead of The End.",
+  "config.teleportstohome.name": "End Portal Block teleports to spawnpoint",
+  "config.teleportstohome.description": "End Portal Block teleports players to player spawn instead of The End."
+}
